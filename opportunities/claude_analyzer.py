@@ -163,7 +163,8 @@ def analyze_candidate(
         candidate: Candidate fields (see :func:`build_prompt`).
         model: Claude model identifier.
         max_tokens: Maximum response tokens.
-        temperature: Sampling temperature.
+        temperature: Ignored. Kept for config/backward compatibility; the
+            anthropic SDK >= 2.x no longer accepts sampling parameters.
         client: Optional pre-built Anthropic client (used for testing). When
             ``None``, a client is created from ``ANTHROPIC_API_KEY``.
 
@@ -189,7 +190,6 @@ def analyze_candidate(
         response = client.messages.create(
             model=model,
             max_tokens=max_tokens,
-            temperature=temperature,
             messages=[{"role": "user", "content": prompt}],
         )
         text = response.content[0].text

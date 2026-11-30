@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T08:16:00+01:00",
+  "generated_at": "2026-11-30T08:17:00+01:00",
   "broker_count": 2,
   "positions": [
     {
@@ -8,7 +8,7 @@
       "pnl_pct": -15.7,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Rebond modeste depuis le plus-bas historique, sans catalyseur et inférieur au marché : fenêtre de sortie."
+      "rationale": "Nette sous-performance un jour de hausse du marché, cours revenu près du plus-bas historique."
     },
     {
       "ticker": "RMS",
@@ -16,7 +16,7 @@
       "pnl_pct": -14.5,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Rebond sectoriel technique dans une tendance baissière, cours juste au-dessus du stop mental."
+      "rationale": "Rebond mou sous les moyennes mobiles, objectifs d'analystes abaissés ; cours au-dessus du stop mental, fenêtre de sortie."
     },
     {
       "ticker": "IPX",
@@ -24,15 +24,15 @@
       "pnl_pct": 7.3,
       "signal": "VENDRE",
       "confidence": "faible",
-      "rationale": "Toujours sous le stop cassé ; restructuration annoncée qui ajoute un risque technique sur la cotation."
+      "rationale": "Rebond sectoriel sans actu propre, perte estimée très au-delà du seuil, restructuration en cours."
     },
     {
       "ticker": "3750",
       "name": "CATL",
       "pnl_pct": -0.6,
-      "signal": "ALLÉGER",
+      "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Pas de rebond malgré la hausse de Hong Kong, stop mental toujours cassé, quotas européens imminents."
+      "rationale": "Cours de Hong Kong non confirmé après une forte hausse du secteur tech : allègement suspendu, stop mental maintenu."
     },
     {
       "ticker": "ASML",
@@ -40,7 +40,7 @@
       "pnl_pct": 11.4,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Le rebond ramène la perte estimée sous le seuil de réévaluation ; stop sous le plus-bas récent plutôt qu'un allègement."
+      "rationale": "Repasse juste au-dessus de l'ancien stop, analystes positifs ; stop sous le plus-bas récent."
     },
     {
       "ticker": "SIE",
@@ -48,7 +48,7 @@
       "pnl_pct": 0.0,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Clôture revenue au-dessus du stop mental, cassure non confirmée ; stop resserré sous le plus-bas de la semaine."
+      "rationale": "Stabilisation au-dessus du stop mental, résistance de la moyenne 200 jours ; stop maintenu."
     },
     {
       "ticker": "QBTS",
@@ -56,7 +56,7 @@
       "pnl_pct": 27.8,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Plus-bas annuel récent, prises de commandes et trésorerie en baisse, tendance baissière intacte."
+      "rationale": "Rebond porté par le secteur après une forte baisse sur trois mois : opportunité de sortie."
     },
     {
       "ticker": "MSCI World",
@@ -64,7 +64,7 @@
       "pnl_pct": 29.8,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "ETF cœur, rebond de marché sans signal propre ; pas de renfort car la ligne dépasse le plafond de pondération."
+      "rationale": "ETF cœur porté par le rebond mondial ; pas de renfort car la ligne dépasse le plafond de pondération."
     },
     {
       "ticker": "EUE",
@@ -72,7 +72,7 @@
       "pnl_pct": 7.2,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "L'indice efface une bonne partie de ses pertes de début de semaine ; aucun signal spécifique."
+      "rationale": "Hausse hebdomadaire de l'indice, mouvement de marché sans signal spécifique."
     },
     {
       "ticker": "EXA1",
@@ -80,7 +80,7 @@
       "pnl_pct": 6.9,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Pas de signal sectoriel propre ; ligne au-dessus du plafond, renfort interdit, seuil d'alerte maintenu près du PRU."
+      "rationale": "Banques en retrait du rebond ; ligne au-dessus du plafond, renfort interdit, seuil d'alerte maintenu près du PRU."
     }
   ],
   "orders_to_consider": [
@@ -88,51 +88,45 @@
       "action": "VENDRE",
       "instrument": "Ottobock (OBCK)",
       "details": "vendre la totalité de la ligne restante, ordre limite",
-      "rationale": "Profiter du rebond pour sortir d'une tendance baissière persistante."
+      "rationale": "Faiblesse relative persistante près du plus-bas historique."
     },
     {
       "action": "VENDRE",
       "instrument": "Hermès (RMS)",
       "details": "vendre la totalité (ou au moins ~2/3), ordre limite",
-      "rationale": "Rebond technique juste au-dessus du stop mental, sans signal de retournement."
+      "rationale": "Tendance baissière intacte, objectifs d'analystes en baisse, cours au-dessus du stop."
     },
     {
       "action": "VENDRE",
       "instrument": "IperionX (IPX)",
       "details": "vendre la totalité, limite recalée sur le cours EUR du courtier, pendant la séance US",
-      "rationale": "Stop cassé, perte très au-delà du seuil de réévaluation, restructuration en cours."
+      "rationale": "Profiter du rebond pour sortir d'une ligne en forte perte et en restructuration."
     },
     {
       "action": "VENDRE",
       "instrument": "D-Wave Quantum (QBTS)",
       "details": "vendre la totalité, ordre limite",
-      "rationale": "Ligne spéculative perdante, plus-bas annuel récent."
-    },
-    {
-      "action": "ALLÉGER",
-      "instrument": "CATL (3750)",
-      "details": "vendre ~la moitié de la ligne, limite recalée sur le cours EUR du courtier",
-      "rationale": "Stop mental cassé et aucun rebond malgré la reprise du marché de Hong Kong."
+      "rationale": "Rebond sectoriel à utiliser pour sortir d'une ligne spéculative perdante."
     },
     {
       "action": "POSER UN STOP",
       "instrument": "ASML Holding (ASML)",
-      "details": "stop sur clôture sous le plus-bas du 25/11 ; remplace l'allègement proposé hier",
-      "rationale": "Perte estimée revenue sous le seuil de réévaluation, mais tendance encore fragile."
+      "details": "stop sur clôture sous le plus-bas du 25/11",
+      "rationale": "Perte estimée sous le seuil de réévaluation, tendance encore fragile."
     },
     {
       "action": "POSER UN STOP",
       "instrument": "Siemens (SIE)",
-      "details": "stop sur clôture sous le plus-bas de la semaine ; remplace l'allègement proposé hier",
-      "rationale": "Cassure du stop non confirmée en clôture."
+      "details": "stop sur clôture sous le plus-bas de la semaine dernière",
+      "rationale": "Stabilisation sans confirmation de reprise de tendance."
     }
   ],
   "risk_flags": [
-    "Rebond européen d'environ 2 % sur faibles volumes et sans Wall Street : retournement non confirmé.",
-    "Quatre lignes sous leurs stops mentaux (ASML, CATL, D-Wave, IperionX) ; Hermès juste au-dessus du sien.",
+    "Rebond hebdomadaire marqué sur volumes de fêtes ; emploi US et dossier Nvidia peuvent relancer la volatilité.",
     "Concentration : deux ETF au-dessus de 25 % du portefeuille.",
     "Quatre lignes avec des pertes estimées bien au-delà du seuil de réévaluation de −15 %.",
     "IperionX : restructuration en cours (changement de société mère), risque technique sur la cotation.",
+    "CATL : aucun cours fiable sur la place de Hong Kong.",
     "Ordres reconduits depuis plusieurs runs sans confirmation d'exécution ; positions de référence anciennes."
   ]
 }

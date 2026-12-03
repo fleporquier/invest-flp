@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:16:00+01:00",
+  "generated_at": "2026-12-03T08:17:00+01:00",
   "broker_count": 2,
   "positions": [
     {
@@ -8,7 +8,7 @@
       "pnl_pct": -15.7,
       "signal": "VENDRE",
       "confidence": "faible",
-      "rationale": "Cours toujours proche du plus-bas historique ; l'initiation positive d'un analyste offre une fenêtre de sortie sur rebond."
+      "rationale": "Deuxième séance de rebond au-dessus de 40 €, mais cours toujours proche du plus-bas historique : sortir sur cette force."
     },
     {
       "ticker": "RMS",
@@ -16,7 +16,7 @@
       "pnl_pct": -14.5,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Nouveau recul dans un marché stable, cours très proche du stop mental : sortir avant la cassure."
+      "rationale": "Stop non cassé en clôture, mais tendance baissière et objectifs d'analystes encore abaissés : sortir sur le léger rebond."
     },
     {
       "ticker": "IPX",
@@ -24,7 +24,7 @@
       "pnl_pct": 7.3,
       "signal": "VENDRE",
       "confidence": "faible",
-      "rationale": "Pas d'actu propre, perte estimée très au-delà du seuil, changement de société mère et regroupement d'actions à venir."
+      "rationale": "Rebond vertical en deux séances sur l'ASX : fenêtre de sortie avant le regroupement d'actions."
     },
     {
       "ticker": "3750",
@@ -32,7 +32,7 @@
       "pnl_pct": -0.6,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Rebond net depuis le plus-bas et entrée prochaine dans un indice tech ; ancien support devenu résistance, stop mental maintenu."
+      "rationale": "Chute intraday largement effacée, entrée prochaine dans le Hang Seng Tech ; pas de double signal."
     },
     {
       "ticker": "ASML",
@@ -40,7 +40,7 @@
       "pnl_pct": 11.4,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Rebond des semi-conducteurs, perte estimée sous le seuil ; stop sous le plus-bas récent."
+      "rationale": "Léger recul avec les puces sous pression réglementaire liée à la Chine ; stop maintenu."
     },
     {
       "ticker": "SIE",
@@ -48,7 +48,7 @@
       "pnl_pct": 0.0,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Légère progression sans actu, résistance de la moyenne 200 jours ; stop maintenu."
+      "rationale": "Se maintient juste au-dessus de la moyenne 200 jours sans actu propre ; stop maintenu."
     },
     {
       "ticker": "QBTS",
@@ -56,7 +56,7 @@
       "pnl_pct": 27.8,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Troisième séance de rebond sectoriel sans nouvelle propre : opportunité de sortie."
+      "rationale": "Cinquième séance de rebond sectoriel sans nouvelle propre : vendre sur ce rebond."
     },
     {
       "ticker": "MSCI World",
@@ -72,7 +72,7 @@
       "pnl_pct": 7.2,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Pause de l'indice après le rebond, sans signal spécifique."
+      "rationale": "Forte hausse de l'indice portée par l'aéronautique, sans signal spécifique."
     },
     {
       "ticker": "EXA1",
@@ -80,32 +80,32 @@
       "pnl_pct": 6.9,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Pas de cours fiable ni d'actu marquante ; ligne au-dessus du plafond, seuil d'alerte maintenu près du PRU."
+      "rationale": "Banques parmi les moteurs du marché mais pas de cours fiable ; ligne au-dessus du plafond, seuil d'alerte maintenu près du PRU."
     }
   ],
   "orders_to_consider": [
     {
       "action": "VENDRE",
-      "instrument": "Ottobock (OBCK)",
-      "details": "vendre la totalité de la ligne restante, limite légèrement au-dessus du dernier cours",
-      "rationale": "Faiblesse persistante près du plus-bas historique ; profiter d'un éventuel rebond lié à l'avis d'un analyste."
+      "instrument": "IperionX (IPX)",
+      "details": "vendre la totalité, limite recalée sur le cours EUR du courtier, de préférence ce matin",
+      "rationale": "Rebond vertical qui peut se retourner vite, avant la restructuration."
     },
     {
       "action": "VENDRE",
       "instrument": "Hermès (RMS)",
-      "details": "vendre la totalité (ou au moins ~2/3), ordre limite",
-      "rationale": "Tendance baissière intacte, cours à ~1 % du stop mental."
+      "details": "vendre la totalité, limite légèrement sous le dernier cours",
+      "rationale": "Tendance baissière et révisions d'objectifs à la baisse."
     },
     {
       "action": "VENDRE",
-      "instrument": "IperionX (IPX)",
-      "details": "vendre la totalité, limite recalée sur le cours EUR du courtier, pendant la séance US",
-      "rationale": "Sortir d'une ligne en forte perte avant le changement de société mère."
+      "instrument": "Ottobock (OBCK)",
+      "details": "vendre la totalité de la ligne restante, limite légèrement sous le dernier cours",
+      "rationale": "Profiter du rebond pour sortir d'une ligne en forte perte."
     },
     {
       "action": "VENDRE",
       "instrument": "D-Wave Quantum (QBTS)",
-      "details": "vendre la totalité, ordre limite",
+      "details": "vendre la totalité, ordre limite pendant la séance US",
       "rationale": "Rebond sectoriel à utiliser pour sortir d'une ligne spéculative perdante."
     },
     {
@@ -117,16 +117,16 @@
     {
       "action": "POSER UN STOP",
       "instrument": "Siemens (SIE)",
-      "details": "stop sur clôture sous le plus-bas de la semaine dernière",
-      "rationale": "Progression sans confirmation de reprise de tendance."
+      "details": "stop sur clôture sous le plus-bas récent",
+      "rationale": "Reprise au-dessus de la moyenne 200 jours non confirmée."
     }
   ],
   "risk_flags": [
-    "Europe à plat, Nasdaq en hausse : séance divergente ; inflation zone euro et emploi US à venir.",
-    "Hermès à ~1 % de son stop mental.",
+    "Correction : le stop d'Hermès n'avait pas été cassé en clôture le 1/12.",
+    "IperionX : rebond vertical réversible ; changement de société mère et regroupement d'actions à venir.",
+    "Pression réglementaire sur les puces (affaire Nvidia/Chine).",
     "Concentration : deux ETF au-dessus de 25 % du portefeuille.",
     "Quatre lignes avec des pertes estimées bien au-delà du seuil de réévaluation de −15 %.",
-    "IperionX : changement de société mère et regroupement d'actions à venir, risque technique sur la cotation.",
     "Ordres reconduits depuis plusieurs runs sans confirmation d'exécution ; positions de référence anciennes."
   ]
 }

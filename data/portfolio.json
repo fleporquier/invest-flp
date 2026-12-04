@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:17:00+01:00",
+  "generated_at": "2026-12-04T08:16:00+01:00",
   "broker_count": 2,
   "positions": [
     {
@@ -8,7 +8,7 @@
       "pnl_pct": -15.7,
       "signal": "VENDRE",
       "confidence": "faible",
-      "rationale": "Deuxième séance de rebond au-dessus de 40 €, mais cours toujours proche du plus-bas historique : sortir sur cette force."
+      "rationale": "Rebond stoppé sur 40 €, cours toujours proche du plus-bas historique : sortir de cette ligne en forte perte."
     },
     {
       "ticker": "RMS",
@@ -16,7 +16,7 @@
       "pnl_pct": -14.5,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Stop non cassé en clôture, mais tendance baissière et objectifs d'analystes encore abaissés : sortir sur le léger rebond."
+      "rationale": "Stabilisation sous toutes les moyennes mobiles et objectifs d'analystes en baisse : sortir sur ce plateau."
     },
     {
       "ticker": "IPX",
@@ -24,15 +24,15 @@
       "pnl_pct": 7.3,
       "signal": "VENDRE",
       "confidence": "faible",
-      "rationale": "Rebond vertical en deux séances sur l'ASX : fenêtre de sortie avant le regroupement d'actions."
+      "rationale": "Forte hausse hebdomadaire sans nouvelle propre qui semble se retourner, avant le regroupement d'actions."
     },
     {
       "ticker": "3750",
       "name": "CATL",
       "pnl_pct": -0.6,
-      "signal": "HOLD",
+      "signal": "POSER UN STOP",
       "confidence": "faible",
-      "rationale": "Chute intraday largement effacée, entrée prochaine dans le Hang Seng Tech ; pas de double signal."
+      "rationale": "Objectif et prévisions abaissés par une grande banque sur un risque de guerre des prix : stop resserré."
     },
     {
       "ticker": "ASML",
@@ -40,7 +40,7 @@
       "pnl_pct": 11.4,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Léger recul avec les puces sous pression réglementaire liée à la Chine ; stop maintenu."
+      "rationale": "Fort rebond avec les puces, ligne revenue près de l'équilibre ; stop maintenu."
     },
     {
       "ticker": "SIE",
@@ -48,7 +48,7 @@
       "pnl_pct": 0.0,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Se maintient juste au-dessus de la moyenne 200 jours sans actu propre ; stop maintenu."
+      "rationale": "Sortie nette au-dessus de la moyenne 200 jours, à confirmer ; stop maintenu."
     },
     {
       "ticker": "QBTS",
@@ -56,7 +56,7 @@
       "pnl_pct": 27.8,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Cinquième séance de rebond sectoriel sans nouvelle propre : vendre sur ce rebond."
+      "rationale": "Rallye d'enthousiasme sectoriel, toujours sous la moyenne 50 jours : vendre sur ce rebond."
     },
     {
       "ticker": "MSCI World",
@@ -72,7 +72,7 @@
       "pnl_pct": 7.2,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Forte hausse de l'indice portée par l'aéronautique, sans signal spécifique."
+      "rationale": "Indice à l'équilibre, sans signal spécifique."
     },
     {
       "ticker": "EXA1",
@@ -80,15 +80,15 @@
       "pnl_pct": 6.9,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Banques parmi les moteurs du marché mais pas de cours fiable ; ligne au-dessus du plafond, seuil d'alerte maintenu près du PRU."
+      "rationale": "Repli des banques sans nouvelle majeure, pas de cours fiable ; ligne au-dessus du plafond, seuil d'alerte maintenu près du PRU."
     }
   ],
   "orders_to_consider": [
     {
       "action": "VENDRE",
       "instrument": "IperionX (IPX)",
-      "details": "vendre la totalité, limite recalée sur le cours EUR du courtier, de préférence ce matin",
-      "rationale": "Rebond vertical qui peut se retourner vite, avant la restructuration."
+      "details": "vendre la totalité, limite recalée sur le cours EUR du courtier, dès ce matin",
+      "rationale": "Le rebond vertical semble se retourner, avant la restructuration."
     },
     {
       "action": "VENDRE",
@@ -100,31 +100,37 @@
       "action": "VENDRE",
       "instrument": "Ottobock (OBCK)",
       "details": "vendre la totalité de la ligne restante, limite légèrement sous le dernier cours",
-      "rationale": "Profiter du rebond pour sortir d'une ligne en forte perte."
+      "rationale": "Ligne en forte perte, rebond qui cale."
     },
     {
       "action": "VENDRE",
       "instrument": "D-Wave Quantum (QBTS)",
       "details": "vendre la totalité, ordre limite pendant la séance US",
-      "rationale": "Rebond sectoriel à utiliser pour sortir d'une ligne spéculative perdante."
+      "rationale": "Rallye sectoriel à utiliser pour sortir d'une ligne spéculative perdante."
+    },
+    {
+      "action": "POSER UN STOP",
+      "instrument": "CATL (3750)",
+      "details": "stop sur clôture environ 4 % sous le cours de mi-séance",
+      "rationale": "Catalyseur négatif et tendance qui se dégrade, perte vs prix de revient non mesurable."
     },
     {
       "action": "POSER UN STOP",
       "instrument": "ASML Holding (ASML)",
       "details": "stop sur clôture sous le plus-bas du 25/11",
-      "rationale": "Perte estimée sous le seuil de réévaluation, tendance encore fragile."
+      "rationale": "Ligne revenue près de l'équilibre, contexte réglementaire encore fragile."
     },
     {
       "action": "POSER UN STOP",
       "instrument": "Siemens (SIE)",
       "details": "stop sur clôture sous le plus-bas récent",
-      "rationale": "Reprise au-dessus de la moyenne 200 jours non confirmée."
+      "rationale": "Sortie au-dessus de la moyenne 200 jours à confirmer."
     }
   ],
   "risk_flags": [
-    "Correction : le stop d'Hermès n'avait pas été cassé en clôture le 1/12.",
-    "IperionX : rebond vertical réversible ; changement de société mère et regroupement d'actions à venir.",
-    "Pression réglementaire sur les puces (affaire Nvidia/Chine).",
+    "CATL : deux grandes banques alertent sur une guerre des prix dans les batteries ; forte baisse ce matin.",
+    "IperionX : rebond vertical qui semble se retourner ; changement de société mère et regroupement d'actions à venir.",
+    "D-Wave : rallye d'enthousiasme sectoriel très réversible.",
     "Concentration : deux ETF au-dessus de 25 % du portefeuille.",
     "Quatre lignes avec des pertes estimées bien au-delà du seuil de réévaluation de −15 %.",
     "Ordres reconduits depuis plusieurs runs sans confirmation d'exécution ; positions de référence anciennes."

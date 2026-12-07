@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:16:00+01:00",
+  "generated_at": "2026-12-07T08:16:00+01:00",
   "broker_count": 2,
   "positions": [
     {
@@ -8,7 +8,7 @@
       "pnl_pct": -15.7,
       "signal": "VENDRE",
       "confidence": "faible",
-      "rationale": "Rebond stoppé sur 40 €, cours toujours proche du plus-bas historique : sortir de cette ligne en forte perte."
+      "rationale": "Cours toujours collé au plus-bas historique, sans catalyseur : sortir de cette ligne en forte perte."
     },
     {
       "ticker": "RMS",
@@ -16,15 +16,15 @@
       "pnl_pct": -14.5,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Stabilisation sous toutes les moyennes mobiles et objectifs d'analystes en baisse : sortir sur ce plateau."
+      "rationale": "Plateau sous les moyennes mobiles et objectifs d'analystes encore abaissés : sortir sur ce plateau."
     },
     {
       "ticker": "IPX",
       "name": "IperionX",
       "pnl_pct": 7.3,
       "signal": "VENDRE",
-      "confidence": "faible",
-      "rationale": "Forte hausse hebdomadaire sans nouvelle propre qui semble se retourner, avant le regroupement d'actions."
+      "confidence": "moyen",
+      "rationale": "Le rebond se retourne et la sortie annoncée d'un grand indice australien va entraîner des ventes forcées."
     },
     {
       "ticker": "3750",
@@ -32,7 +32,7 @@
       "pnl_pct": -0.6,
       "signal": "POSER UN STOP",
       "confidence": "faible",
-      "rationale": "Objectif et prévisions abaissés par une grande banque sur un risque de guerre des prix : stop resserré."
+      "rationale": "Entrée dans un indice tech ce jour, mais alertes sur une guerre des prix toujours présentes : stop maintenu."
     },
     {
       "ticker": "ASML",
@@ -40,7 +40,7 @@
       "pnl_pct": 11.4,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Fort rebond avec les puces, ligne revenue près de l'équilibre ; stop maintenu."
+      "rationale": "Repli lié aux doutes sur l'IA, mais le titre reste au-dessus du stop ; stop maintenu."
     },
     {
       "ticker": "SIE",
@@ -48,7 +48,7 @@
       "pnl_pct": 0.0,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Sortie nette au-dessus de la moyenne 200 jours, à confirmer ; stop maintenu."
+      "rationale": "Se maintient au-dessus de la moyenne 200 jours, à confirmer ; stop maintenu."
     },
     {
       "ticker": "QBTS",
@@ -56,7 +56,7 @@
       "pnl_pct": 27.8,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Rallye d'enthousiasme sectoriel, toujours sous la moyenne 50 jours : vendre sur ce rebond."
+      "rationale": "Retournement brutal du rallye quantique et titre bien sous sa moyenne 50 jours : sortir."
     },
     {
       "ticker": "MSCI World",
@@ -72,7 +72,7 @@
       "pnl_pct": 7.2,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Indice à l'équilibre, sans signal spécifique."
+      "rationale": "Bonne semaine pour l'indice, sans signal spécifique."
     },
     {
       "ticker": "EXA1",
@@ -80,7 +80,7 @@
       "pnl_pct": 6.9,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Repli des banques sans nouvelle majeure, pas de cours fiable ; ligne au-dessus du plafond, seuil d'alerte maintenu près du PRU."
+      "rationale": "Deuxième séance de repli des banques, pas de cours fiable ; ligne au-dessus du plafond, seuil d'alerte maintenu près du PRU."
     }
   ],
   "orders_to_consider": [
@@ -88,7 +88,7 @@
       "action": "VENDRE",
       "instrument": "IperionX (IPX)",
       "details": "vendre la totalité, limite recalée sur le cours EUR du courtier, dès ce matin",
-      "rationale": "Le rebond vertical semble se retourner, avant la restructuration."
+      "rationale": "Rebond retourné et ventes indicielles attendues avant la sortie d'indice."
     },
     {
       "action": "VENDRE",
@@ -105,8 +105,8 @@
     {
       "action": "VENDRE",
       "instrument": "D-Wave Quantum (QBTS)",
-      "details": "vendre la totalité, ordre limite pendant la séance US",
-      "rationale": "Rallye sectoriel à utiliser pour sortir d'une ligne spéculative perdante."
+      "details": "vendre la totalité, ordre limite proche du dernier cours pendant la séance US",
+      "rationale": "Rallye sectoriel retourné : sortir d'une ligne spéculative perdante sans attendre un rebond."
     },
     {
       "action": "POSER UN STOP",
@@ -128,9 +128,10 @@
     }
   ],
   "risk_flags": [
-    "CATL : deux grandes banques alertent sur une guerre des prix dans les batteries ; forte baisse ce matin.",
-    "IperionX : rebond vertical qui semble se retourner ; changement de société mère et regroupement d'actions à venir.",
-    "D-Wave : rallye d'enthousiasme sectoriel très réversible.",
+    "IperionX : sortie d'un grand indice australien le 21/12, changement de société mère et regroupement d'actions à venir.",
+    "D-Wave : forte chute après un rallye de +40 %, actions collectives en cours.",
+    "Contexte IA / macro dégradé (emploi US négatif, doutes sur OpenAI) : pression sur la tech.",
+    "CATL : alertes de grandes banques sur une guerre des prix ; cours contradictoires ce matin.",
     "Concentration : deux ETF au-dessus de 25 % du portefeuille.",
     "Quatre lignes avec des pertes estimées bien au-delà du seuil de réévaluation de −15 %.",
     "Ordres reconduits depuis plusieurs runs sans confirmation d'exécution ; positions de référence anciennes."

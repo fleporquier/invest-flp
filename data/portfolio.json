@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:16:00+01:00",
+  "generated_at": "2026-12-08T08:15:00+01:00",
   "broker_count": 2,
   "positions": [
     {
@@ -8,7 +8,7 @@
       "pnl_pct": -15.7,
       "signal": "VENDRE",
       "confidence": "faible",
-      "rationale": "Cours toujours collé au plus-bas historique, sans catalyseur : sortir de cette ligne en forte perte."
+      "rationale": "Toujours au plus-bas, et un analyste abaisse ses prévisions de croissance : sortir de cette ligne en forte perte."
     },
     {
       "ticker": "RMS",
@@ -16,7 +16,7 @@
       "pnl_pct": -14.5,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Plateau sous les moyennes mobiles et objectifs d'analystes encore abaissés : sortir sur ce plateau."
+      "rationale": "Abaissement de recommandation par un grand broker et titre aux plus-bas de quatre ans, proche du stop : sortir."
     },
     {
       "ticker": "IPX",
@@ -24,7 +24,7 @@
       "pnl_pct": 7.3,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Le rebond se retourne et la sortie annoncée d'un grand indice australien va entraîner des ventes forcées."
+      "rationale": "Nouvelle forte baisse à l'approche de la sortie d'un grand indice australien : ventes forcées attendues."
     },
     {
       "ticker": "3750",
@@ -32,7 +32,7 @@
       "pnl_pct": -0.6,
       "signal": "POSER UN STOP",
       "confidence": "faible",
-      "rationale": "Entrée dans un indice tech ce jour, mais alertes sur une guerre des prix toujours présentes : stop maintenu."
+      "rationale": "Entrée dans un indice tech déjà en partie effacée ; stop maintenu, désormais proche du cours."
     },
     {
       "ticker": "ASML",
@@ -40,7 +40,7 @@
       "pnl_pct": 11.4,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Repli lié aux doutes sur l'IA, mais le titre reste au-dessus du stop ; stop maintenu."
+      "rationale": "Suit la faiblesse des semi-conducteurs mais reste nettement au-dessus du stop ; stop maintenu."
     },
     {
       "ticker": "SIE",
@@ -48,7 +48,7 @@
       "pnl_pct": 0.0,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Se maintient au-dessus de la moyenne 200 jours, à confirmer ; stop maintenu."
+      "rationale": "Recul avec le marché, sans actualité propre, au-dessus de la moyenne 200 jours ; stop maintenu."
     },
     {
       "ticker": "QBTS",
@@ -56,7 +56,7 @@
       "pnl_pct": 27.8,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Retournement brutal du rallye quantique et titre bien sous sa moyenne 50 jours : sortir."
+      "rationale": "Petit rebond sectoriel sans nouvelle propre, titre toujours sous sa moyenne 50 jours : en profiter pour sortir."
     },
     {
       "ticker": "MSCI World",
@@ -72,7 +72,7 @@
       "pnl_pct": 7.2,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Bonne semaine pour l'indice, sans signal spécifique."
+      "rationale": "Indice stable, sans signal spécifique."
     },
     {
       "ticker": "EXA1",
@@ -80,7 +80,7 @@
       "pnl_pct": 6.9,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Deuxième séance de repli des banques, pas de cours fiable ; ligne au-dessus du plafond, seuil d'alerte maintenu près du PRU."
+      "rationale": "Banques en stabilisation, pas de cours fiable ; ligne au-dessus du plafond, seuil d'alerte maintenu près du PRU."
     }
   ],
   "orders_to_consider": [
@@ -88,31 +88,31 @@
       "action": "VENDRE",
       "instrument": "IperionX (IPX)",
       "details": "vendre la totalité, limite recalée sur le cours EUR du courtier, dès ce matin",
-      "rationale": "Rebond retourné et ventes indicielles attendues avant la sortie d'indice."
+      "rationale": "Baisse qui s'accélère avant les ventes indicielles liées à la sortie d'indice."
     },
     {
       "action": "VENDRE",
       "instrument": "Hermès (RMS)",
-      "details": "vendre la totalité, limite légèrement sous le dernier cours",
-      "rationale": "Tendance baissière et révisions d'objectifs à la baisse."
+      "details": "vendre la totalité, limite recalée légèrement sous le dernier cours (l'ancienne limite est au-dessus du marché)",
+      "rationale": "Abaissement de recommandation et titre proche de ses plus-bas ; stop dur juste en dessous."
     },
     {
       "action": "VENDRE",
       "instrument": "Ottobock (OBCK)",
       "details": "vendre la totalité de la ligne restante, limite légèrement sous le dernier cours",
-      "rationale": "Ligne en forte perte, rebond qui cale."
+      "rationale": "Ligne en forte perte, prévisions d'analystes abaissées."
     },
     {
       "action": "VENDRE",
       "instrument": "D-Wave Quantum (QBTS)",
       "details": "vendre la totalité, ordre limite proche du dernier cours pendant la séance US",
-      "rationale": "Rallye sectoriel retourné : sortir d'une ligne spéculative perdante sans attendre un rebond."
+      "rationale": "Profiter d'un petit rebond sectoriel pour sortir d'une ligne spéculative perdante."
     },
     {
       "action": "POSER UN STOP",
       "instrument": "CATL (3750)",
-      "details": "stop sur clôture environ 4 % sous le cours de mi-séance",
-      "rationale": "Catalyseur négatif et tendance qui se dégrade, perte vs prix de revient non mesurable."
+      "details": "stop sur clôture environ 2 % sous le cours de ce matin",
+      "rationale": "Hausse liée à l'entrée en indice déjà effacée en partie ; risque de guerre des prix."
     },
     {
       "action": "POSER UN STOP",
@@ -128,10 +128,11 @@
     }
   ],
   "risk_flags": [
+    "Hermès : abaissement de recommandation, titre proche du stop dur.",
     "IperionX : sortie d'un grand indice australien le 21/12, changement de société mère et regroupement d'actions à venir.",
-    "D-Wave : forte chute après un rallye de +40 %, actions collectives en cours.",
-    "Contexte IA / macro dégradé (emploi US négatif, doutes sur OpenAI) : pression sur la tech.",
-    "CATL : alertes de grandes banques sur une guerre des prix ; cours contradictoires ce matin.",
+    "CATL : cours proche du niveau de stop.",
+    "Contexte IA / macro : Nasdaq en baisse deux séances de suite, Fed cette semaine.",
+    "D-Wave : titre très volatil, actions collectives en cours.",
     "Concentration : deux ETF au-dessus de 25 % du portefeuille.",
     "Quatre lignes avec des pertes estimées bien au-delà du seuil de réévaluation de −15 %.",
     "Ordres reconduits depuis plusieurs runs sans confirmation d'exécution ; positions de référence anciennes."

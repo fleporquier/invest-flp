@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:16:00+01:00",
+  "generated_at": "2026-12-11T08:15:00+01:00",
   "broker_count": 2,
   "positions": [
     {
@@ -8,15 +8,15 @@
       "pnl_pct": -15.7,
       "signal": "VENDRE",
       "confidence": "faible",
-      "rationale": "Reste sous 40 € et finit dernier du TecDAX à midi : sortir de cette ligne en forte perte."
+      "rationale": "Cinquième baisse d'affilée, le titre se rapproche de son plus-bas historique : sortir de cette ligne en forte perte."
     },
     {
       "ticker": "RMS",
       "name": "Hermès",
       "pnl_pct": -14.5,
       "signal": "VENDRE",
-      "confidence": "moyen",
-      "rationale": "Le luxe ne participe pas au rebond du marché ; le stop dur est probablement franchi à la clôture."
+      "confidence": "élevé",
+      "rationale": "Deuxième clôture sous le stop dur, désormais confirmé, avec un titre proche de son plus-bas annuel."
     },
     {
       "ticker": "IPX",
@@ -24,7 +24,7 @@
       "pnl_pct": 7.3,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Rebond technique après trois fortes baisses : une fenêtre de sortie avant les ventes forcées liées à la sortie d'indice."
+      "rationale": "Le titre est parmi les pires de son indice ce matin, avant les ventes forcées liées à la sortie d'indice."
     },
     {
       "ticker": "3750",
@@ -32,7 +32,7 @@
       "pnl_pct": -0.6,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Clôture sous le niveau de stop, avec un abaissement de recommandation et une actualité sectorielle négative."
+      "rationale": "Deuxième clôture sous le niveau de stop, et la baisse se poursuit ce matin."
     },
     {
       "ticker": "ASML",
@@ -40,7 +40,7 @@
       "pnl_pct": 11.4,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Repli lié au risque réglementaire et à une baisse d'objectif d'analyste ; stop maintenu."
+      "rationale": "Le titre se rapproche du stop, et la chute du Nasdaq survenue après la clôture européenne n'est pas encore intégrée."
     },
     {
       "ticker": "SIE",
@@ -48,7 +48,7 @@
       "pnl_pct": 0.0,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Stable au-dessus de la moyenne 200 jours, sans actualité propre ; stop maintenu."
+      "rationale": "Résiste mieux que le DAX, porté par son actualité de portefeuille ; stop maintenu."
     },
     {
       "ticker": "QBTS",
@@ -56,7 +56,7 @@
       "pnl_pct": 27.8,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Petit rebond sans changement de tendance ; la Fed plus restrictive pèse sur les valeurs spéculatives."
+      "rationale": "Forte baisse avec la tech, rebond effacé ; tendance baissière confirmée."
     },
     {
       "ticker": "MSCI World",
@@ -72,7 +72,7 @@
       "pnl_pct": 7.2,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Rebond de l'indice, sans signal spécifique."
+      "rationale": "Baisse de l'indice avec le marché, sans signal spécifique."
     },
     {
       "ticker": "EXA1",
@@ -87,38 +87,38 @@
     {
       "action": "VENDRE",
       "instrument": "IperionX (IPX)",
-      "details": "vendre la totalité dès ce matin, limite recalée sur le cours EUR du courtier",
-      "rationale": "Rebond technique à saisir avant les ventes forcées liées à la sortie d'indice."
+      "details": "vendre la totalité, limite recalée sur le cours EUR du courtier, après l'ouverture",
+      "rationale": "Forte baisse ce matin et sortie d'indice imminente."
     },
     {
       "action": "VENDRE",
       "instrument": "CATL (3750)",
       "details": "vendre la totalité, limite proche du cours EUR du courtier (stop déclenché)",
-      "rationale": "La clôture de Hong Kong est passée sous le niveau de stop, avec un abaissement de recommandation récent."
+      "rationale": "Deuxième clôture sous le niveau de stop, la baisse se poursuit."
     },
     {
       "action": "VENDRE",
       "instrument": "Hermès (RMS)",
-      "details": "vendre la totalité, limite légèrement sous le dernier cours",
-      "rationale": "Stop dur probablement franchi à la clôture, le luxe restant à l'écart du rebond."
+      "details": "vendre la totalité, limite environ 1 % sous le dernier cours",
+      "rationale": "Stop dur confirmé par deux clôtures sous le seuil."
     },
     {
       "action": "VENDRE",
       "instrument": "Ottobock (OBCK)",
-      "details": "vendre la totalité de la ligne restante, limite légèrement sous le dernier cours",
-      "rationale": "Ligne en forte perte, tendance baissière."
+      "details": "vendre la totalité de la ligne restante, limite environ 1 % sous le dernier cours",
+      "rationale": "Ligne en forte perte, cinquième baisse d'affilée."
     },
     {
       "action": "VENDRE",
       "instrument": "D-Wave Quantum (QBTS)",
       "details": "vendre la totalité, ordre limite proche du dernier cours pendant la séance US",
-      "rationale": "Ligne spéculative perdante, volatilité attendue autour de l'inflation US."
+      "rationale": "Ligne spéculative perdante, rebond effacé par la baisse de la tech."
     },
     {
       "action": "POSER UN STOP",
       "instrument": "ASML Holding (ASML)",
-      "details": "stop sur clôture sous le plus-bas du 25/11 (à environ 6 % du cours)",
-      "rationale": "Ligne proche de l'équilibre, contexte réglementaire encore fragile."
+      "details": "stop sur clôture sous le plus-bas du 25/11 (à environ 5 % du cours)",
+      "rationale": "Contexte tech et réglementaire fragile ; ouverture en baisse probable."
     },
     {
       "action": "POSER UN STOP",
@@ -128,11 +128,12 @@
     }
   ],
   "risk_flags": [
-    "CATL : stop franchi à la clôture de Hong Kong (clôture calculée, à confirmer).",
-    "Hermès : stop dur probablement franchi à la clôture.",
-    "IperionX : sortie d'un grand indice australien le 21/12, changement de société mère et regroupement d'actions à venir.",
-    "Macro : hausse de taux de la Fed et projections plus restrictives ; inflation US aujourd'hui, BCE le 17/12.",
+    "Macro : chute de −3 % du Nasdaq, inflation US persistante, Fed plus restrictive et inquiétudes sur l'IA ; la baisse s'étend à l'Asie ce matin.",
+    "Hermès : stop dur franchi deux fois à la clôture.",
+    "CATL : stop franchi deux fois à la clôture.",
+    "IperionX : sortie d'un grand indice australien le 21/12, transfert de la société mère aux États-Unis à venir.",
     "D-Wave : titre très volatil, actions collectives en cours.",
+    "ASML : proche du niveau de stop.",
     "Concentration : deux ETF au-dessus de 25 % du portefeuille.",
     "Quatre lignes avec des pertes estimées bien au-delà du seuil de réévaluation de −15 %.",
     "Ordres reconduits depuis plusieurs runs sans confirmation d'exécution ; positions de référence anciennes."

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T08:15:00+01:00",
+  "generated_at": "2026-12-16T08:15:00+01:00",
   "broker_count": 2,
   "positions": [
     {
@@ -8,7 +8,7 @@
       "pnl_pct": -15.7,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Tendance baissière sans catalyseur, titre bloqué près de son plus-bas historique."
+      "rationale": "Tendance baissière sans catalyseur, titre proche de son plus-bas historique."
     },
     {
       "ticker": "RMS",
@@ -16,7 +16,7 @@
       "pnl_pct": -14.5,
       "signal": "VENDRE",
       "confidence": "élevé",
-      "rationale": "Quatrième clôture sous le stop dur, analystes qui abaissent recommandation et objectif."
+      "rationale": "Cinquième clôture sous le stop dur, luxe toujours vendu après des dégradations d'analystes."
     },
     {
       "ticker": "IPX",
@@ -24,7 +24,7 @@
       "pnl_pct": 7.3,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Ventes forcées attendues avec la sortie d'indice dans quatre séances."
+      "rationale": "Ventes forcées attendues avec la sortie d'indice dans trois séances."
     },
     {
       "ticker": "3750",
@@ -32,7 +32,7 @@
       "pnl_pct": -0.6,
       "signal": "VENDRE",
       "confidence": "faible",
-      "rationale": "Stop franchi deux fois à la clôture, sans reprise depuis ; recul à l'ouverture à confirmer."
+      "rationale": "Pas de reprise du seuil de report ; stop fragile, cours du jour contradictoire."
     },
     {
       "ticker": "ASML",
@@ -40,7 +40,7 @@
       "pnl_pct": 11.4,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Séance neutre en Europe, mais recul des semi-conducteurs américains hier soir ; stop à maintenir."
+      "rationale": "Recul de la tech, le titre se rapproche du stop malgré un avis d'analyste positif."
     },
     {
       "ticker": "SIE",
@@ -48,7 +48,7 @@
       "pnl_pct": 0.0,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Séance neutre, le titre reste à distance raisonnable du stop."
+      "rationale": "Forte baisse après un indicateur de confiance allemand faible ; le titre est désormais proche du stop."
     },
     {
       "ticker": "QBTS",
@@ -56,7 +56,7 @@
       "pnl_pct": 27.8,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Ligne spéculative en forte baisse, sur un marché tech qui se retourne."
+      "rationale": "Ligne spéculative en forte baisse dans un marché tech en repli."
     },
     {
       "ticker": "MSCI World",
@@ -72,7 +72,7 @@
       "pnl_pct": 7.2,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Indice stable, sans signal spécifique ; BCE jeudi."
+      "rationale": "Baisse alignée sur l'indice, sans signal spécifique ; BCE demain."
     },
     {
       "ticker": "EXA1",
@@ -80,7 +80,7 @@
       "pnl_pct": 6.9,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Pas de cours fiable ; seuil d'alerte maintenu près du PRU ; BCE le 17/12."
+      "rationale": "Banques en tête de la baisse européenne, mais pas de cours fiable ; seuil d'alerte maintenu près du PRU."
     }
   ],
   "orders_to_consider": [
@@ -88,19 +88,19 @@
       "action": "VENDRE",
       "instrument": "IperionX (IPX)",
       "details": "vendre la totalité, limite recalée sur le cours EUR du courtier, avant la sortie d'indice",
-      "rationale": "Ventes forcées attendues dans quatre séances avec la sortie d'indice."
+      "rationale": "Ventes forcées attendues dans trois séances avec la sortie d'indice."
     },
     {
       "action": "VENDRE",
       "instrument": "CATL (3750)",
       "details": "vendre la totalité, limite proche du cours EUR du courtier",
-      "rationale": "Deux clôtures sous le stop, condition de report non remplie."
+      "rationale": "Seuil de report non repris, stop fragile."
     },
     {
       "action": "VENDRE",
       "instrument": "Hermès (RMS)",
       "details": "vendre la totalité, limite environ 1 % sous le dernier cours",
-      "rationale": "Quatrième clôture sous le stop dur, analystes plus négatifs."
+      "rationale": "Cinquième clôture sous le stop dur, luxe toujours sous pression."
     },
     {
       "action": "VENDRE",
@@ -117,23 +117,25 @@
     {
       "action": "POSER UN STOP",
       "instrument": "ASML Holding (ASML)",
-      "details": "stop sur clôture sous le plus-bas du 25/11 (à environ 7 à 8 % du cours)",
-      "rationale": "Recul des semi-conducteurs américains hier soir, contexte tech fragile."
+      "details": "stop sur clôture sous le plus-bas du 25/11 (à environ 5 % du cours)",
+      "rationale": "Repli de la tech, distance au stop qui se réduit."
     },
     {
       "action": "POSER UN STOP",
       "instrument": "Siemens (SIE)",
-      "details": "stop sur clôture sous le plus-bas récent (à environ 6 % du cours)",
-      "rationale": "Séance neutre ; protection à maintenir dans un marché fragile."
+      "details": "stop sur clôture sous le plus-bas récent (à environ 3 % du cours)",
+      "rationale": "Forte baisse hier ; le stop pourrait être touché rapidement."
     }
   ],
   "risk_flags": [
-    "Macro : retournement de Wall Street hier (S&P 500 −1,15 %), en baisse d'environ 5 % depuis le début du mois ; décisions de taux cette semaine, BCE le 17/12.",
-    "Hermès : quatrième clôture sous le stop dur, analystes qui revoient leurs attentes à la baisse.",
-    "CATL : stop franchi deux fois à la clôture, sans reprise depuis.",
+    "Macro : S&P 500 −1,3 % hier et environ −6 % depuis le début du mois ; crainte d'une hausse de taux de la Fed en janvier ; BCE le 17/12.",
+    "Europe : banques et luxe en tête de la baisse hier (Stoxx 600 −1,2 %).",
+    "Siemens : à environ 3 % du stop après une baisse de 3 % en une séance.",
+    "ASML : à environ 5 % du stop, contexte tech et restrictions export vers la Chine défavorables.",
+    "Hermès : cinquième clôture sous le stop dur.",
+    "CATL : stop fragile, cours du jour contradictoire selon les sources.",
     "IperionX : sortie d'un grand indice australien le 21/12, transfert de la société mère aux États-Unis à venir.",
     "D-Wave : titre très volatil, actions collectives en cours.",
-    "ASML : risque de repli à l'ouverture après la baisse des semi-conducteurs américains.",
     "Concentration : deux ETF au-dessus de 25 % du portefeuille.",
     "Quatre lignes avec des pertes estimées bien au-delà du seuil de réévaluation de −15 %.",
     "Ordres reconduits depuis plusieurs runs sans confirmation d'exécution ; positions de référence anciennes."

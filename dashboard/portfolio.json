@@ -1,36 +1,36 @@
 {
-  "generated_at": "2026-12-22T08:17:00+01:00",
+  "generated_at": "2026-12-23T08:17:00+01:00",
   "broker_count": 2,
   "positions": [
-    {"ticker": "OBCK", "name": "Ottobock", "pnl_pct": -15.7, "signal": "VENDRE", "confidence": "moyen", "rationale": "Dernier cours connu au niveau du stop dur, proche du plus-bas historique."},
-    {"ticker": "RMS", "name": "Hermès", "pnl_pct": -14.5, "signal": "VENDRE", "confidence": "élevé", "rationale": "Neuvième clôture sous le stop dur ; la hausse suit le marché et les objectifs d'analystes baissent."},
-    {"ticker": "IPX", "name": "IperionX", "pnl_pct": 7.3, "signal": "VENDRE", "confidence": "faible", "rationale": "Se stabilise après sa sortie d'indice, sans vrai rebond ; tendance très dégradée."},
-    {"ticker": "3750", "name": "CATL", "pnl_pct": -0.6, "signal": "HOLD", "confidence": "faible", "rationale": "Seuil de report repris en clôture : vente suspendue, mais signal fragile."},
-    {"ticker": "ASML", "name": "ASML Holding", "pnl_pct": 11.4, "signal": "POSER UN STOP", "confidence": "moyen", "rationale": "Le Congrès américain a voté des restrictions d'export vers la Chine ; stop resserré."},
+    {"ticker": "OBCK", "name": "Ottobock", "pnl_pct": -15.7, "signal": "VENDRE", "confidence": "moyen", "rationale": "Stagne juste au-dessus de son plus-bas historique alors que le marché monte."},
+    {"ticker": "RMS", "name": "Hermès", "pnl_pct": -14.5, "signal": "VENDRE", "confidence": "élevé", "rationale": "Dixième clôture sous le stop dur ; recule un jour de hausse du marché."},
+    {"ticker": "IPX", "name": "IperionX", "pnl_pct": 7.3, "signal": "VENDRE", "confidence": "faible", "rationale": "Rebond d'environ 10 % en une semaine à utiliser pour sortir ; tendance de fond très dégradée."},
+    {"ticker": "3750", "name": "CATL", "pnl_pct": -0.6, "signal": "HOLD", "confidence": "faible", "rationale": "Oscille sans direction, environ 3 % au-dessus du seuil de vente."},
+    {"ticker": "ASML", "name": "ASML Holding", "pnl_pct": 11.4, "signal": "POSER UN STOP", "confidence": "moyen", "rationale": "Baisse après le vote américain sur les exportations ; stop non touché, décision présidentielle en attente."},
     {"ticker": "SIE", "name": "Siemens", "pnl_pct": 0.0, "signal": "POSER UN STOP", "confidence": "moyen", "rationale": "Suit l'indice allemand sans signal propre ; stop maintenu."},
-    {"ticker": "QBTS", "name": "D-Wave Quantum", "pnl_pct": 27.8, "signal": "VENDRE", "confidence": "faible", "rationale": "Net rebond à utiliser pour sortir ; la reprise technique abaisse la confiance."},
+    {"ticker": "QBTS", "name": "D-Wave Quantum", "pnl_pct": 27.8, "signal": "VENDRE", "confidence": "moyen", "rationale": "Le rebond a échoué, avec une chute d'environ 10 % en une séance."},
     {"ticker": "MSCI World", "name": "Amundi MSCI World Swap Dist", "pnl_pct": 29.8, "signal": "HOLD", "confidence": "moyen", "rationale": "Proche de son plus-haut annuel sans essoufflement ; pas de renfort car au-dessus du plafond de pondération."},
     {"ticker": "EUE", "name": "iShares Core EURO STOXX 50", "pnl_pct": 7.2, "signal": "HOLD", "confidence": "faible", "rationale": "Suit l'indice, sans signal propre."},
-    {"ticker": "EXA1", "name": "iShares EURO STOXX Banks", "pnl_pct": 6.9, "signal": "HOLD", "confidence": "faible", "rationale": "Nettement au-dessus du seuil d'alerte ; la hausse des taux soutient les banques."}
+    {"ticker": "EXA1", "name": "iShares EURO STOXX Banks", "pnl_pct": 6.9, "signal": "HOLD", "confidence": "moyen", "rationale": "Net redressement porté par les banques ; pas de renfort car au-dessus du plafond de pondération."}
   ],
   "orders_to_consider": [
-    {"action": "POSER UN STOP", "instrument": "ASML Holding (ASML)", "details": "stop sur clôture resserré à environ 6 % sous le cours", "rationale": "Loi américaine sur les exportations de puces votée, en attente de décision présidentielle."},
-    {"action": "VENDRE", "instrument": "Hermès (RMS)", "details": "vendre la totalité, limite environ 1 % sous le dernier cours", "rationale": "Stop dur cassé depuis neuf séances."},
-    {"action": "VENDRE", "instrument": "Ottobock (OBCK)", "details": "vendre la totalité de la ligne restante, limite environ 1 % sous le dernier cours", "rationale": "Au niveau du stop dur, proche du plus-bas historique."},
-    {"action": "VENDRE", "instrument": "D-Wave Quantum (QBTS)", "details": "vendre la totalité, ordre limite pendant la séance US", "rationale": "Ligne spéculative perdante ; rebond à exploiter pour sortir."},
-    {"action": "VENDRE", "instrument": "IperionX (IPX)", "details": "vendre la totalité, limite au cours du courtier ou légèrement au-dessus, sans urgence", "rationale": "Tendance dégradée et risque lié au changement de société mère."},
-    {"action": "POSER UN STOP", "instrument": "Siemens (SIE)", "details": "stop sur clôture environ 5 % sous le cours", "rationale": "Protéger la ligne, sans signal propre."}
+    {"action": "POSER UN STOP", "instrument": "ASML Holding (ASML)", "details": "stop sur clôture à environ 3 % sous le cours", "rationale": "Décision présidentielle américaine attendue, possiblement marchés fermés."},
+    {"action": "VENDRE", "instrument": "Hermès (RMS)", "details": "vendre la totalité, limite environ 1 % sous le dernier cours", "rationale": "Stop dur cassé depuis dix séances."},
+    {"action": "VENDRE", "instrument": "Ottobock (OBCK)", "details": "vendre la totalité de la ligne restante, limite environ 1 % sous le dernier cours", "rationale": "Proche du plus-bas historique, sans rebond."},
+    {"action": "VENDRE", "instrument": "IperionX (IPX)", "details": "vendre la totalité, limite environ 2 % sous le dernier cours", "rationale": "Profiter du rebond en cours."},
+    {"action": "VENDRE", "instrument": "D-Wave Quantum (QBTS)", "details": "vendre la totalité, ordre limite pendant la séance US", "rationale": "Ligne spéculative perdante dont le rebond a échoué."},
+    {"action": "POSER UN STOP", "instrument": "Siemens (SIE)", "details": "stop sur clôture environ 6 % sous le cours", "rationale": "Protéger la ligne, sans signal propre."}
   ],
   "risk_flags": [
-    "ASML : loi américaine votée par le Congrès, restreignant les ventes et la maintenance en Chine ; riposte de Pékin possible.",
-    "Hermès : neuvième clôture sous le stop dur.",
-    "Ottobock : dernier cours connu au niveau du stop dur ; pas de cours récent.",
-    "CATL : vente suspendue mais titre fragile, proche du seuil de vente.",
+    "ASML : loi américaine sur les exportations de puces en attente de signature ou de veto ; cours proche du stop.",
+    "Hermès : dixième clôture sous le stop dur.",
+    "Ottobock : proche de son plus-bas historique.",
+    "CATL : titre fragile, proche du seuil de vente.",
     "IperionX : transfert de la société mère aux États-Unis début 2027.",
-    "D-Wave : titre très volatil, valorisation extrême.",
+    "D-Wave : titre très volatil.",
     "Concentration : deux ETF au-dessus de 25 % du portefeuille.",
     "Quatre lignes avec des pertes estimées bien au-delà du seuil de réévaluation de −15 %.",
-    "Semaine de Noël : volumes faibles.",
+    "Semaine de Noël : volumes faibles et marchés fermés.",
     "Ordres reconduits depuis plusieurs runs sans confirmation d'exécution ; positions de référence anciennes."
   ]
 }

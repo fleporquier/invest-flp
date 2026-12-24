@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T08:17:00+01:00",
+  "generated_at": "2026-12-24T08:16:00+01:00",
   "broker_count": 2,
   "positions": [
     {
@@ -8,7 +8,7 @@
       "pnl_pct": -15.7,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Stagne juste au-dessus de son plus-bas historique alors que le marché monte."
+      "rationale": "Reste collé à son plus-bas historique alors que le marché allemand progresse nettement."
     },
     {
       "ticker": "RMS",
@@ -16,7 +16,7 @@
       "pnl_pct": -14.5,
       "signal": "VENDRE",
       "confidence": "élevé",
-      "rationale": "Dixième clôture sous le stop dur ; recule un jour de hausse du marché."
+      "rationale": "Onzième clôture sous le stop dur ; analystes prudents sur la fin d'année."
     },
     {
       "ticker": "IPX",
@@ -24,7 +24,7 @@
       "pnl_pct": 7.3,
       "signal": "VENDRE",
       "confidence": "faible",
-      "rationale": "Rebond d'environ 10 % en une semaine à utiliser pour sortir ; tendance de fond très dégradée."
+      "rationale": "Rebond en cours à utiliser pour sortir ; tendance de fond très dégradée."
     },
     {
       "ticker": "3750",
@@ -40,7 +40,7 @@
       "pnl_pct": 11.4,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Baisse après le vote américain sur les exportations ; stop non touché, décision présidentielle en attente."
+      "rationale": "Petit rebond, stop non touché ; décision présidentielle américaine toujours en attente."
     },
     {
       "ticker": "SIE",
@@ -48,7 +48,7 @@
       "pnl_pct": 0.0,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Suit l'indice allemand sans signal propre ; stop maintenu."
+      "rationale": "Progresse avec l'indice allemand et revient au prix d'achat ; stop maintenu."
     },
     {
       "ticker": "QBTS",
@@ -56,7 +56,7 @@
       "pnl_pct": 27.8,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Le rebond a échoué, avec une chute d'environ 10 % en une séance."
+      "rationale": "Deuxième forte baisse de suite, un jour où le Nasdaq monte."
     },
     {
       "ticker": "MSCI World",
@@ -79,8 +79,8 @@
       "name": "iShares EURO STOXX Banks",
       "pnl_pct": 6.9,
       "signal": "HOLD",
-      "confidence": "moyen",
-      "rationale": "Net redressement porté par les banques ; pas de renfort car au-dessus du plafond de pondération."
+      "confidence": "faible",
+      "rationale": "Secteur bancaire bien orienté, dernier cours non lu ; pas de renfort car au-dessus du plafond de pondération."
     }
   ],
   "orders_to_consider": [
@@ -94,7 +94,7 @@
       "action": "VENDRE",
       "instrument": "Hermès (RMS)",
       "details": "vendre la totalité, limite environ 1 % sous le dernier cours",
-      "rationale": "Stop dur cassé depuis dix séances."
+      "rationale": "Stop dur cassé depuis onze séances."
     },
     {
       "action": "VENDRE",
@@ -117,20 +117,20 @@
     {
       "action": "POSER UN STOP",
       "instrument": "Siemens (SIE)",
-      "details": "stop sur clôture environ 6 % sous le cours",
+      "details": "stop sur clôture environ 7 % sous le cours",
       "rationale": "Protéger la ligne, sans signal propre."
     }
   ],
   "risk_flags": [
-    "ASML : loi américaine sur les exportations de puces en attente de signature ou de veto ; cours proche du stop.",
-    "Hermès : dixième clôture sous le stop dur.",
+    "ASML : loi américaine sur les exportations de puces en attente de signature ou de veto d'ici début janvier ; cours proche du stop.",
+    "Hermès : onzième clôture sous le stop dur.",
     "Ottobock : proche de son plus-bas historique.",
     "CATL : titre fragile, proche du seuil de vente.",
     "IperionX : transfert de la société mère aux États-Unis début 2027.",
     "D-Wave : titre très volatil.",
     "Concentration : deux ETF au-dessus de 25 % du portefeuille.",
     "Quatre lignes avec des pertes estimées bien au-delà du seuil de réévaluation de −15 %.",
-    "Semaine de Noël : volumes faibles et marchés fermés.",
+    "Noël : marchés allemands fermés, ordres à préparer pour le lundi 28 décembre.",
     "Ordres reconduits depuis plusieurs runs sans confirmation d'exécution ; positions de référence anciennes."
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:15:00+01:00",
+  "generated_at": "2026-12-28T08:15:00+01:00",
   "broker_count": 2,
   "positions": [
     {
@@ -8,7 +8,7 @@
       "pnl_pct": -15.7,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Pas de séance allemande le 24 décembre ; reste proche de son plus-bas historique."
+      "rationale": "Aucun élément nouveau ; reste proche de son plus-bas historique."
     },
     {
       "ticker": "RMS",
@@ -16,7 +16,7 @@
       "pnl_pct": -14.5,
       "signal": "VENDRE",
       "confidence": "élevé",
-      "rationale": "Petit rebond, mais douzième clôture sous le stop dur."
+      "rationale": "Douze clôtures sous le stop dur et objectifs d'analystes abaissés en décembre."
     },
     {
       "ticker": "IPX",
@@ -24,7 +24,7 @@
       "pnl_pct": 7.3,
       "signal": "VENDRE",
       "confidence": "faible",
-      "rationale": "Rebond en cours à utiliser pour sortir ; tendance de fond très dégradée."
+      "rationale": "Le rebond marque une pause ; tendance de fond très dégradée."
     },
     {
       "ticker": "3750",
@@ -32,7 +32,7 @@
       "pnl_pct": -0.6,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Sans direction, environ 3 % au-dessus du seuil de vente."
+      "rationale": "Environ 3 % au-dessus du seuil de vente au 24 décembre ; cours du jour non trouvé, à vérifier."
     },
     {
       "ticker": "ASML",
@@ -40,7 +40,7 @@
       "pnl_pct": 11.4,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Trump annonce qu'il signera la loi sur les puces ; réaction limitée, stop non touché."
+      "rationale": "La loi américaine sur les puces va s'appliquer sans veto ; stop non touché au dernier cours connu."
     },
     {
       "ticker": "SIE",
@@ -48,7 +48,7 @@
       "pnl_pct": 0.0,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Pas de séance allemande le 24 décembre ; proche du prix d'achat, stop maintenu."
+      "rationale": "Pas d'actualité propre ; proche du prix d'achat, stop maintenu."
     },
     {
       "ticker": "QBTS",
@@ -79,8 +79,8 @@
       "name": "iShares EURO STOXX Banks",
       "pnl_pct": 6.9,
       "signal": "HOLD",
-      "confidence": "faible",
-      "rationale": "Secteur bancaire bien orienté, dernier cours non lu ; pas de renfort car au-dessus du plafond de pondération."
+      "confidence": "moyen",
+      "rationale": "Secteur bancaire bien orienté ; pas de renfort car au-dessus du plafond de pondération."
     }
   ],
   "orders_to_consider": [
@@ -88,13 +88,13 @@
       "action": "POSER UN STOP",
       "instrument": "ASML Holding (ASML)",
       "details": "stop sur clôture à environ 4 % sous le cours",
-      "rationale": "Signature de la loi américaine sur les puces annoncée, possiblement marchés fermés."
+      "rationale": "La loi américaine sur les puces va entrer en vigueur sans veto ; valeurs de puces en baisse en Asie."
     },
     {
       "action": "VENDRE",
       "instrument": "Hermès (RMS)",
       "details": "vendre la totalité, limite environ 1 % sous le dernier cours",
-      "rationale": "Stop dur cassé depuis douze séances."
+      "rationale": "Stop dur cassé depuis douze clôtures."
     },
     {
       "action": "VENDRE",
@@ -105,8 +105,8 @@
     {
       "action": "VENDRE",
       "instrument": "IperionX (IPX)",
-      "details": "vendre la totalité, limite environ 4 % sous le dernier cours",
-      "rationale": "Profiter du rebond en cours."
+      "details": "vendre la totalité, limite environ 3 % sous le dernier cours",
+      "rationale": "Profiter du rebond récent pour sortir."
     },
     {
       "action": "VENDRE",
@@ -122,15 +122,15 @@
     }
   ],
   "risk_flags": [
-    "ASML : Trump annonce qu'il signera la loi sur les exportations de puces ; risque d'écart à l'ouverture de lundi.",
-    "Hermès : douzième clôture sous le stop dur.",
+    "ASML : la loi sur les exportations de puces va s'appliquer sans signature ni veto ; risque d'écart à l'ouverture.",
+    "Hermès : douze clôtures sous le stop dur.",
     "Ottobock : proche de son plus-bas historique.",
-    "CATL : titre fragile, proche du seuil de vente.",
-    "IperionX : transfert de la société mère aux États-Unis début 2027.",
+    "CATL : proche du seuil de vente, cours du 28 décembre non trouvé.",
+    "IperionX : vote le 27 janvier sur le transfert de la société mère aux États-Unis.",
     "D-Wave : titre très volatil.",
     "Concentration : deux ETF au-dessus de 25 % du portefeuille.",
     "Quatre lignes avec des pertes estimées bien au-delà du seuil de réévaluation de −15 %.",
-    "Noël : marchés fermés, ordres à préparer pour le lundi 28 décembre.",
+    "Réouverture après Noël : volumes faibles, mouvements possiblement amplifiés.",
     "Ordres reconduits depuis plusieurs runs sans confirmation d'exécution ; positions de référence anciennes."
   ]
 }

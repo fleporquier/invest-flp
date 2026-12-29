@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-12-29T07:15:56+00:00",
+  "results": [
+    {
+      "ticker": "ANSS",
+      "name": "Leverage Shares 1X Short Anthro",
+      "category": "us_tech_ai",
+      "sector": null,
+      "country": "United States",
+      "drop_1d": 1.82,
+      "drop_5d": -2.01,
+      "drop_1m": -51.37,
+      "score": 25.92,
+      "rsi_14": 47.56,
+      "macd_signal": "NEUTRAL",
+      "dist_ma50_pct": null,
+      "dist_ma200_pct": null,
+      "range_52w_position": 0.016,
+      "technical_score": 35,
+      "low_news_coverage": true,
+      "verdict": "ATTENDRE",
+      "type_baisse": "MIXTE",
+      "raison_baisse": "Analyse Claude indisponible.",
+      "catalyseur_rebond": null,
+      "niveau_entree_suggere": null,
+      "horizon": "MOYEN",
+      "conviction": 0,
+      "risques_majeurs": [
+        "Verdict non disponible"
+      ],
+      "pea": false,
+      "tr": true,
+      "etf_pea_alt": "PUST.PA"
+    },
+    {
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems, Inc.",
+      "category": "us_tech_ai",
+      "sector": "Technology",
+      "country": "United States",
+      "drop_1d": -0.43,
+      "drop_5d": -14.16,
+      "drop_1m": -5.59,
+      "score": 7.13,
+      "rsi_14": 38.63,
+      "macd_signal": "BEARISH_CROSS",
+      "dist_ma50_pct": -10.77,
+      "dist_ma200_pct": null,
+      "range_52w_position": 0.009,
+      "technical_score": 20,
+      "low_news_coverage": true,
+      "verdict": "ATTENDRE",
+      "type_baisse": "MIXTE",
+      "raison_baisse": "Analyse Claude indisponible.",
+      "catalyseur_rebond": null,
+      "niveau_entree_suggere": null,
+      "horizon": "MOYEN",
+      "conviction": 0,
+      "risques_majeurs": [
+        "Verdict non disponible"
+      ],
+      "pea": false,
+      "tr": true,
+      "etf_pea_alt": "PUST.PA"
+    }
+  ]
+}

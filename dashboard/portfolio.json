@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:15:00+01:00",
+  "generated_at": "2026-12-29T08:15:00+01:00",
   "broker_count": 2,
   "positions": [
     {
@@ -8,7 +8,7 @@
       "pnl_pct": -15.7,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Aucun élément nouveau ; reste proche de son plus-bas historique."
+      "rationale": "Léger mieux, mais encore tout près de son plus-bas historique et sans actualité porteuse."
     },
     {
       "ticker": "RMS",
@@ -16,7 +16,7 @@
       "pnl_pct": -14.5,
       "signal": "VENDRE",
       "confidence": "élevé",
-      "rationale": "Douze clôtures sous le stop dur et objectifs d'analystes abaissés en décembre."
+      "rationale": "Treizième clôture sous le stop dur ; le titre ne profite pas de la hausse du CAC 40."
     },
     {
       "ticker": "IPX",
@@ -24,7 +24,7 @@
       "pnl_pct": 7.3,
       "signal": "VENDRE",
       "confidence": "faible",
-      "rationale": "Le rebond marque une pause ; tendance de fond très dégradée."
+      "rationale": "Tendance de fond très dégradée ; cours du 28 décembre non trouvé."
     },
     {
       "ticker": "3750",
@@ -32,7 +32,7 @@
       "pnl_pct": -0.6,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Environ 3 % au-dessus du seuil de vente au 24 décembre ; cours du jour non trouvé, à vérifier."
+      "rationale": "Environ 1 % au-dessus du seuil de vente au dernier cours connu ; clôture à vérifier."
     },
     {
       "ticker": "ASML",
@@ -40,7 +40,7 @@
       "pnl_pct": 11.4,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "La loi américaine sur les puces va s'appliquer sans veto ; stop non touché au dernier cours connu."
+      "rationale": "Le titre résiste bien, mais la loi américaine sur les puces s'applique vendredi ; stop maintenu."
     },
     {
       "ticker": "SIE",
@@ -48,7 +48,7 @@
       "pnl_pct": 0.0,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Pas d'actualité propre ; proche du prix d'achat, stop maintenu."
+      "rationale": "Revenu juste au-dessus du prix d'achat ; stop maintenu."
     },
     {
       "ticker": "QBTS",
@@ -56,7 +56,7 @@
       "pnl_pct": 27.8,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Le petit rebond n'efface qu'une faible part de la chute récente."
+      "rationale": "Chute de 5 % lundi : le petit rebond est entièrement effacé."
     },
     {
       "ticker": "MSCI World",
@@ -85,52 +85,52 @@
   ],
   "orders_to_consider": [
     {
-      "action": "POSER UN STOP",
-      "instrument": "ASML Holding (ASML)",
-      "details": "stop sur clôture à environ 4 % sous le cours",
-      "rationale": "La loi américaine sur les puces va entrer en vigueur sans veto ; valeurs de puces en baisse en Asie."
-    },
-    {
       "action": "VENDRE",
       "instrument": "Hermès (RMS)",
-      "details": "vendre la totalité, limite environ 1 % sous le dernier cours",
-      "rationale": "Stop dur cassé depuis douze clôtures."
+      "details": "vendre la totalité, limite environ 1,5 % sous le dernier cours",
+      "rationale": "Stop dur cassé depuis treize clôtures."
+    },
+    {
+      "action": "POSER UN STOP",
+      "instrument": "ASML Holding (ASML)",
+      "details": "stop sur clôture à environ 6 % sous le cours",
+      "rationale": "La loi américaine sur les puces doit s'appliquer vendredi ; riposte chinoise inconnue."
     },
     {
       "action": "VENDRE",
       "instrument": "Ottobock (OBCK)",
-      "details": "vendre la totalité de la ligne restante, limite environ 1 % sous le dernier cours",
-      "rationale": "Proche du plus-bas historique, sans rebond."
-    },
-    {
-      "action": "VENDRE",
-      "instrument": "IperionX (IPX)",
-      "details": "vendre la totalité, limite environ 3 % sous le dernier cours",
-      "rationale": "Profiter du rebond récent pour sortir."
+      "details": "vendre la totalité de la ligne restante, limite environ 3 % sous le dernier cours",
+      "rationale": "Proche du plus-bas historique, sans vrai rebond."
     },
     {
       "action": "VENDRE",
       "instrument": "D-Wave Quantum (QBTS)",
-      "details": "vendre la totalité, ordre limite pendant la séance US",
+      "details": "vendre la totalité, limite environ 2,5 % sous le dernier cours, pendant la séance US",
       "rationale": "Ligne spéculative perdante dont le rebond a échoué."
+    },
+    {
+      "action": "VENDRE",
+      "instrument": "IperionX (IPX)",
+      "details": "vendre la totalité, limite environ 3 % sous le dernier cours connu",
+      "rationale": "Profiter du rebond récent pour sortir."
     },
     {
       "action": "POSER UN STOP",
       "instrument": "Siemens (SIE)",
-      "details": "stop sur clôture environ 7 % sous le cours",
+      "details": "stop sur clôture environ 7,5 % sous le cours",
       "rationale": "Protéger la ligne, sans signal propre."
     }
   ],
   "risk_flags": [
-    "ASML : la loi sur les exportations de puces va s'appliquer sans signature ni veto ; risque d'écart à l'ouverture.",
-    "Hermès : douze clôtures sous le stop dur.",
+    "ASML : la loi américaine sur les exportations de puces doit s'appliquer le 1er janvier ; risque d'écart à l'ouverture.",
+    "Hermès : treize clôtures sous le stop dur.",
     "Ottobock : proche de son plus-bas historique.",
-    "CATL : proche du seuil de vente, cours du 28 décembre non trouvé.",
+    "CATL : à environ 1 % du seuil de vente, clôture du 28 décembre à confirmer.",
     "IperionX : vote le 27 janvier sur le transfert de la société mère aux États-Unis.",
-    "D-Wave : titre très volatil.",
+    "D-Wave : titre très volatil, en baisse de 5 % lundi.",
     "Concentration : deux ETF au-dessus de 25 % du portefeuille.",
     "Quatre lignes avec des pertes estimées bien au-delà du seuil de réévaluation de −15 %.",
-    "Réouverture après Noël : volumes faibles, mouvements possiblement amplifiés.",
+    "Fin d'année : volumes très faibles, mouvements possiblement amplifiés.",
     "Ordres reconduits depuis plusieurs runs sans confirmation d'exécution ; positions de référence anciennes."
   ]
 }

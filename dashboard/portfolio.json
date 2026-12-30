@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:15:00+01:00",
+  "generated_at": "2026-12-30T08:15:00+01:00",
   "broker_count": 2,
   "positions": [
     {
@@ -8,7 +8,7 @@
       "pnl_pct": -15.7,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Léger mieux, mais encore tout près de son plus-bas historique et sans actualité porteuse."
+      "rationale": "À environ 2 % de son plus-bas historique, sans rebond ni actualité porteuse."
     },
     {
       "ticker": "RMS",
@@ -16,7 +16,7 @@
       "pnl_pct": -14.5,
       "signal": "VENDRE",
       "confidence": "élevé",
-      "rationale": "Treizième clôture sous le stop dur ; le titre ne profite pas de la hausse du CAC 40."
+      "rationale": "Quatorzième clôture sous le stop dur ; Barclays est passé à la vente mi-décembre."
     },
     {
       "ticker": "IPX",
@@ -24,7 +24,7 @@
       "pnl_pct": 7.3,
       "signal": "VENDRE",
       "confidence": "faible",
-      "rationale": "Tendance de fond très dégradée ; cours du 28 décembre non trouvé."
+      "rationale": "Le rebond de décembre plafonne dans une tendance de fond très dégradée ; clôture du 29 décembre non trouvée."
     },
     {
       "ticker": "3750",
@@ -32,7 +32,7 @@
       "pnl_pct": -0.6,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Environ 1 % au-dessus du seuil de vente au dernier cours connu ; clôture à vérifier."
+      "rationale": "Rebond d'environ 4 % en séance ce matin : le titre repasse environ 5 % au-dessus du seuil de vente."
     },
     {
       "ticker": "ASML",
@@ -40,7 +40,7 @@
       "pnl_pct": 11.4,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Le titre résiste bien, mais la loi américaine sur les puces s'applique vendredi ; stop maintenu."
+      "rationale": "Le titre tient avant l'entrée en vigueur de la loi américaine sur les puces ; riposte chinoise inconnue, stop maintenu."
     },
     {
       "ticker": "SIE",
@@ -48,7 +48,7 @@
       "pnl_pct": 0.0,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Revenu juste au-dessus du prix d'achat ; stop maintenu."
+      "rationale": "Stable autour du prix d'achat, sans signal propre ; stop maintenu."
     },
     {
       "ticker": "QBTS",
@@ -56,7 +56,7 @@
       "pnl_pct": 27.8,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Chute de 5 % lundi : le petit rebond est entièrement effacé."
+      "rationale": "Hausse de 3,1 % mardi portée par le secteur, sans nouvelle propre : fenêtre de sortie un peu meilleure."
     },
     {
       "ticker": "MSCI World",
@@ -87,26 +87,26 @@
     {
       "action": "VENDRE",
       "instrument": "Hermès (RMS)",
-      "details": "vendre la totalité, limite environ 1,5 % sous le dernier cours",
-      "rationale": "Stop dur cassé depuis treize clôtures."
+      "details": "vendre la totalité, limite environ 1 % sous le dernier cours",
+      "rationale": "Stop dur cassé depuis quatorze clôtures."
     },
     {
       "action": "POSER UN STOP",
       "instrument": "ASML Holding (ASML)",
       "details": "stop sur clôture à environ 6 % sous le cours",
-      "rationale": "La loi américaine sur les puces doit s'appliquer vendredi ; riposte chinoise inconnue."
+      "rationale": "Loi américaine sur les puces attendue en vigueur vendredi ; riposte chinoise inconnue."
     },
     {
       "action": "VENDRE",
       "instrument": "Ottobock (OBCK)",
-      "details": "vendre la totalité de la ligne restante, limite environ 3 % sous le dernier cours",
+      "details": "vendre la totalité de la ligne restante, limite environ 2 % sous le dernier cours, de préférence avant 14h00",
       "rationale": "Proche du plus-bas historique, sans vrai rebond."
     },
     {
       "action": "VENDRE",
       "instrument": "D-Wave Quantum (QBTS)",
-      "details": "vendre la totalité, limite environ 2,5 % sous le dernier cours, pendant la séance US",
-      "rationale": "Ligne spéculative perdante dont le rebond a échoué."
+      "details": "vendre la totalité, limite environ 2 % sous le dernier cours, pendant la séance US",
+      "rationale": "Ligne spéculative perdante ; profiter du rebond du secteur pour sortir."
     },
     {
       "action": "VENDRE",
@@ -122,15 +122,15 @@
     }
   ],
   "risk_flags": [
-    "ASML : la loi américaine sur les exportations de puces doit s'appliquer le 1er janvier ; risque d'écart à l'ouverture.",
-    "Hermès : treize clôtures sous le stop dur.",
+    "ASML : loi américaine sur les puces attendue en vigueur le 1er janvier, avec 150 jours laissés aux alliés ; riposte chinoise possible.",
+    "Hermès : quatorze clôtures sous le stop dur.",
     "Ottobock : proche de son plus-bas historique.",
-    "CATL : à environ 1 % du seuil de vente, clôture du 28 décembre à confirmer.",
+    "CATL : rebond en séance, seuil de vente désormais à environ 5 % ; clôture à confirmer.",
     "IperionX : vote le 27 janvier sur le transfert de la société mère aux États-Unis.",
-    "D-Wave : titre très volatil, en baisse de 5 % lundi.",
+    "D-Wave : titre très volatil, +3,1 % mardi après −5 % lundi.",
     "Concentration : deux ETF au-dessus de 25 % du portefeuille.",
     "Quatre lignes avec des pertes estimées bien au-delà du seuil de réévaluation de −15 %.",
-    "Fin d'année : volumes très faibles, mouvements possiblement amplifiés.",
+    "Fin d'année : volumes très faibles ; Xetra ferme aujourd'hui à 14h00 et rouvre le 4 janvier.",
     "Ordres reconduits depuis plusieurs runs sans confirmation d'exécution ; positions de référence anciennes."
   ]
 }

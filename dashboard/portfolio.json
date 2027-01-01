@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:15:00+01:00",
+  "generated_at": "2027-01-01T08:15:00+01:00",
   "broker_count": 2,
   "positions": [
     {
@@ -8,7 +8,7 @@
       "pnl_pct": -15.7,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "À environ 2 % de son plus-bas historique, sans rebond ni actualité porteuse ; cours du 30 décembre non trouvé."
+      "rationale": "À environ 2 % de son plus-bas historique, sans actualité porteuse ; pas de séance Xetra jeudi."
     },
     {
       "ticker": "RMS",
@@ -16,7 +16,7 @@
       "pnl_pct": -14.5,
       "signal": "VENDRE",
       "confidence": "élevé",
-      "rationale": "Quinzième clôture sous le stop dur ; les analystes abaissent leurs objectifs sur le luxe."
+      "rationale": "Seizième clôture sous le stop dur, après une année 2026 à environ −44 %."
     },
     {
       "ticker": "IPX",
@@ -24,7 +24,7 @@
       "pnl_pct": 7.3,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Chute d'environ 8 % mercredi : le rebond de décembre a échoué dans une tendance de fond très dégradée."
+      "rationale": "Un petit rebond éventuel jeudi n'efface pas la chute d'environ 8 % de mercredi."
     },
     {
       "ticker": "3750",
@@ -32,7 +32,7 @@
       "pnl_pct": -0.6,
       "signal": "HOLD",
       "confidence": "faible",
-      "rationale": "Rebond d'environ 4 % confirmé en clôture mercredi, mais pas encore de tendance établie."
+      "rationale": "Environ 5 % au-dessus du seuil de vente, sans tendance établie ; clôture de jeudi non trouvée."
     },
     {
       "ticker": "ASML",
@@ -40,7 +40,7 @@
       "pnl_pct": 11.4,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Quasi stable malgré une grosse commande de SK Hynix ; loi américaine sur les puces imminente, stop maintenu."
+      "rationale": "Le titre résiste, mais la loi américaine sur les puces s'applique pendant la fermeture des marchés ; stop maintenu."
     },
     {
       "ticker": "SIE",
@@ -48,7 +48,7 @@
       "pnl_pct": 0.0,
       "signal": "POSER UN STOP",
       "confidence": "moyen",
-      "rationale": "Légèrement au-dessus du prix d'achat, sans signal propre ; stop maintenu."
+      "rationale": "Légèrement au-dessus du prix d'achat, sans nouvelle ; stop maintenu."
     },
     {
       "ticker": "QBTS",
@@ -56,7 +56,7 @@
       "pnl_pct": 27.8,
       "signal": "VENDRE",
       "confidence": "moyen",
-      "rationale": "Baisse de 2 % mercredi alors qu'IonQ monte : le titre ne profite plus de la hausse du secteur."
+      "rationale": "Baisse d'environ 5 % jeudi avec tout le secteur quantique ; le rebond de décembre s'efface."
     },
     {
       "ticker": "MSCI World",
@@ -64,7 +64,7 @@
       "pnl_pct": 29.8,
       "signal": "HOLD",
       "confidence": "moyen",
-      "rationale": "Proche de son plus-haut annuel sans essoufflement ; pas de renfort car au-dessus du plafond de pondération."
+      "rationale": "Proche de son plus-haut annuel, à revérifier lundi après les baisses de Wall Street ; au-dessus du plafond de pondération."
     },
     {
       "ticker": "EUE",
@@ -80,20 +80,20 @@
       "pnl_pct": 6.9,
       "signal": "HOLD",
       "confidence": "moyen",
-      "rationale": "Indice bancaire stable ; pas de renfort car au-dessus du plafond de pondération."
+      "rationale": "Secteur bancaire bien orienté ; pas de renfort car au-dessus du plafond de pondération."
     }
   ],
   "orders_to_consider": [
     {
       "action": "VENDRE",
       "instrument": "Hermès (RMS)",
-      "details": "vendre la totalité, limite environ 1 % sous le dernier cours",
-      "rationale": "Stop dur cassé depuis quinze clôtures."
+      "details": "vendre la totalité, limite environ 1 % sous le dernier cours, à la réouverture lundi 4 janvier",
+      "rationale": "Stop dur cassé depuis seize clôtures."
     },
     {
       "action": "POSER UN STOP",
       "instrument": "ASML Holding (ASML)",
-      "details": "stop sur clôture à environ 6 % sous le cours",
+      "details": "stop sur clôture à environ 5 % sous le cours, à la réouverture lundi 4 janvier",
       "rationale": "Loi américaine sur les puces en vigueur en tout début d'année ; riposte chinoise possible."
     },
     {
@@ -105,14 +105,14 @@
     {
       "action": "VENDRE",
       "instrument": "D-Wave Quantum (QBTS)",
-      "details": "vendre la totalité, limite environ 2 % sous le dernier cours, dès que la place de cotation est ouverte",
-      "rationale": "Ligne spéculative perdante, qui décroche de son secteur."
+      "details": "vendre la totalité, limite environ 2 % sous le dernier cours, à la réouverture lundi 4 janvier",
+      "rationale": "Ligne spéculative perdante, en nouvelle baisse."
     },
     {
       "action": "VENDRE",
       "instrument": "IperionX (IPX)",
-      "details": "vendre la totalité, limite environ 3 % sous le dernier cours, dès que la place de cotation est ouverte",
-      "rationale": "Le rebond a échoué : chute d'environ 8 % mercredi."
+      "details": "vendre la totalité, limite environ 3 % sous le dernier cours, à la réouverture lundi 4 janvier",
+      "rationale": "Le rebond de décembre a échoué."
     },
     {
       "action": "POSER UN STOP",
@@ -122,15 +122,16 @@
     }
   ],
   "risk_flags": [
-    "ASML : loi américaine sur les puces en vigueur le 1er ou le 2 janvier ; riposte chinoise possible, l'Europe ne réagira que lundi.",
-    "Hermès : quinze clôtures sous le stop dur.",
+    "ASML : loi américaine sur les puces en vigueur le 1er ou le 2 janvier selon les sources ; riposte chinoise possible, l'Europe ne réagira que lundi.",
+    "Hermès : seize clôtures sous le stop dur.",
     "Ottobock : proche de son plus-bas historique.",
-    "IperionX : −8 % mercredi ; vote le 27 janvier sur le transfert de la société mère aux États-Unis.",
+    "D-Wave : environ −5 % jeudi.",
+    "IperionX : vote le 27 janvier sur le transfert de la société mère aux États-Unis.",
     "CATL : seuil de vente à environ 5 % sous le cours.",
-    "Fed : le compte rendu laisse craindre d'autres hausses de taux, défavorables aux valeurs spéculatives.",
+    "Wall Street : quatre séances de baisse de suite.",
     "Concentration : deux ETF au-dessus de 25 % du portefeuille.",
     "Quatre lignes avec des pertes estimées bien au-delà du seuil de réévaluation de −15 %.",
-    "Fin d'année : Xetra fermé aujourd'hui, Euronext écourté ; réouverture complète le 4 janvier.",
+    "Bourses fermées aujourd'hui ; réouverture le 4 janvier.",
     "Ordres reconduits depuis plusieurs runs sans confirmation d'exécution ; positions de référence anciennes."
   ]
 }
